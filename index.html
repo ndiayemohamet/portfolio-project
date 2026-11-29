@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamet Ndiaye — Portfolio</title>
+  <meta name="description" content="Portfolio de Mohamet Ndiaye, étudiant en Mathématiques et Informatique, filière TDSI à l'UCAD.">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Mohamet<span>.dev</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about">à propos</a>
+        <a href="#skills">compétences</a>
+        <a href="#projects">projets</a>
+        <a href="#contact">contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">// étudiant en mathématiques &amp; informatique</p>
+          <h1>Salut, je suis <span class="accent">Mohamet Ndiaye</span>.<br>Passionné par les technologies et le numérique.</h1>
+          <p class="hero-desc">
+            Étudiant en Licence 3 de Mathématiques et Informatique,
+            filière Transmission de Données et Sécurité de l'Information (TDSI)
+            à l'Université Cheikh Anta Diop de Dakar.
+            Je développe mes compétences en programmation et en développement informatique.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+            <a href="#contact" class="btn btn-ghost">Me contacter</a>
+          </div>
+        </div>
+
+        <div class="editor-window" aria-hidden="true">
+          <div class="editor-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="editor-title">whoami.js</span>
+          </div>
+          <pre class="editor-body"><code><span class="code-key">const</span> <span class="code-var">etudiant</span> = {
+  nom: <span class="code-str">"Mohamet Ndiaye"</span>,
+  formation: <span class="code-str">"Licence 3 TDSI"</span>,
+  universite: <span class="code-str">"UCAD"</span>,
+  stack: [<span class="code-str">"Java"</span>, <span class="code-str">"HTML"</span>, <span class="code-str">"CSS"</span>, <span class="code-str">"JS"</span>],
+};
+
+<span class="code-comment">// apprendre, coder et progresser</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="section-label">01 — à propos</p>
+        <h2 class="section-title">Qui je suis</h2>
+        <p class="section-text">
+          Je suis Mohamet Ndiaye, étudiant en Licence 3 de Mathématiques et
+          Informatique à l'Université Cheikh Anta Diop de Dakar, dans la
+          filière Transmission de Données et Sécurité de l'Information (TDSI).
+          Je m'intéresse particulièrement à la programmation, au développement
+          informatique et aux nouvelles technologies. À travers mes études
+          et mes projets personnels, je cherche à renforcer mes connaissances
+          et à développer mes compétences techniques.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <p class="section-label">02 — compétences</p>
+        <h2 class="section-title">Mes compétences techniques</h2>
+        <div class="skills-grid">
+          <div class="skill-tag"><span class="mono">import</span> Java</div>
+          <div class="skill-tag"><span class="mono">import</span> HTML5</div>
+          <div class="skill-tag"><span class="mono">import</span> CSS3</div>
+          <div class="skill-tag"><span class="mono">import</span> JavaScript</div>
+          <div class="skill-tag"><span class="mono">import</span> PHP</div>
+          <div class="skill-tag"><span class="mono">import</span> Informatique</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="section-label">03 — projets</p>
+        <h2 class="section-title">Mes réalisations</h2>
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="images/projet-1.jpg" alt="Projet Java" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Programmation Java</h3>
+              <p>Travaux pratiques et exercices de programmation orientée objet avec Java.</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Voir le projet ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="images/projet-2.jpg" alt="Travaux pratiques informatiques" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Travaux pratiques informatiques</h3>
+              <p>Ensemble de travaux pratiques réalisés dans le cadre de ma formation universitaire.</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Voir le projet ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="images/projet-3.jpg" alt="Détection de fraude bancaire" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Détection de fraude bancaire</h3>
+              <p>Projet informatique autour de la détection des transactions bancaires potentiellement frauduleuses.</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Voir le projet ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-inner">
+        <div>
+          <p class="section-label">04 — contact</p>
+          <h2 class="section-title">Entrons en contact</h2>
+          <p class="section-text">
+            Vous avez une question, une proposition de collaboration
+            ou un projet à partager ? N'hésitez pas à me contacter.
+          </p>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Nom</label>
+            <input type="text" id="name" name="name" required minlength="2">
+            <span class="error-msg" data-for="name"></span>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <span class="error-msg" data-for="email"></span>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+            <span class="error-msg" data-for="message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mohamet Ndiaye — construit avec HTML, CSS, JS &amp; PHP.</p>
+      <div class="socials">
+<a href="https://github.com/ndiayemohamet"
+   target="_blank"
+   rel="noopener">
+   GitHub
+</a>        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
